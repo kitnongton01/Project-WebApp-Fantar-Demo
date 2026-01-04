@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fantar | Messages</title>
+    <link rel="stylesheet" href="asset/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-wind"></i>
+                <span>Fantar</span>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Explore New</span>
+                </a>
+                <a href="category.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-list"></i>
+                    <span>Category</span>
+                </a>
+                <a href="popular.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-bolt"></i>
+                    <span>Popular Product</span>
+                </a>
+                <a href="living_gifts.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-gift"></i>
+                    <span>Living and Gifts</span>
+                </a>
+                <a href="about.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-user"></i>
+                    <span>About Me</span>
+                </a>
+            </nav>
+
+            <div class="quick-action">
+                <p class="section-title">Quick Action</p>
+                <a href="request_product.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-couch"></i>
+                    <span>Request Product</span>
+                </a>
+                <a href="messages.html" class="nav-item active" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-message"></i>
+                    <span>Messages</span>
+                </a>
+            </div>
+
+            <div class="last-orders">
+                <p class="section-title">Last Orders</p>
+                <div class="order-item">
+                    <div class="order-img" style="background-color: #e0d7f1;"></div>
+                    <span>XYP Sofa... <a>View Order</a></span>
+                </div>
+                <div class="order-item">
+                    <div class="order-img" style="background-color: #d1ecf1;"></div>
+                    <span>CZ Vase... <a>View Order</a></span>
+                </div>
+                <div class="order-item">
+                    <div class="order-img" style="background-color: #fce4ec;"></div>
+                    <span>Angel sto... <a>View Order</a></span>
+                </div>
+                <div class="order-item">
+                    <div class="order-img" style="background-color: #e8f5e9;"></div>
+                    <span>Betty sto... <a>View Order</a></span>
+                </div>
+                <a class="see-all">See All</a>
+            </div>
+
+            <button class="logout-btn">
+                <span>Log Out</span>
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            </button>
+        </aside>
+
+        <main class="main-content" style="display: flex; gap: 20px; height: 95vh; padding-bottom: 0;">
+            <!-- Chat List -->
+            <div class="chat-sidebar" style="width: 300px; border-right: 1px solid #eee; padding-right: 20px;">
+                <div class="search-bar" style="width: 100%; margin-bottom: 20px;">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search chats">
+                </div>
+                <div class="chat-list-item active">
+                    <div class="avatar-circle">S</div>
+                    <div class="chat-info">
+                        <h4>Fantar Support</h4>
+                        <p>Your order is on the way!</p>
+                    </div>
+                    <span class="time">2m</span>
+                </div>
+                <!-- Mock Items -->
+                <div class="chat-list-item">
+                    <div class="avatar-circle" style="background: #e8f5e9; color: #2e7d32;">A</div>
+                    <div class="chat-info">
+                        <h4>Alex Designer</h4>
+                        <p>Can we customize the...</p>
+                    </div>
+                    <span class="time">1h</span>
+                </div>
+            </div>
+
+            <!-- Active Chat -->
+            <div class="chat-window" style="flex: 1; display: flex; flex-direction: column;">
+                <div class="chat-header"
+                    style="border-bottom: 1px solid #eee; padding-bottom: 15px; margin-bottom: 20px;">
+                    <h3>Fantar Support<strong> (Demo)</strong></h3>
+                    <p style="color: green; font-size: 12px;">Online</p>
+                </div>
+
+                <div class="messages-area"
+                    style="flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 15px;">
+                    <div class="message received">
+                        <p>Hello Martin! How can I help you today?</p>
+                        <span class="msg-time">10:00 AM</span>
+                    </div>
+                    <div class="message sent">
+                        <p>Hi, I wanted to check the status of my order #12345.</p>
+                        <span class="msg-time">10:02 AM</span>
+                    </div>
+                    <div class="message received">
+                        <p>Let me check that for you. One moment please.</p>
+                        <span class="msg-time">10:03 AM</span>
+                    </div>
+                    <div class="message received">
+                        <p>Great news! It has been shipped and will arrive by Friday.</p>
+                        <span class="msg-time">10:05 AM</span>
+                    </div>
+                </div>
+
+                <div class="chat-input-area" style="margin-top: 20px; display: flex; gap: 10px;">
+                    <input type="text" placeholder="Type a message..."
+                        style="flex: 1; padding: 15px; background: #f8f9fa; border: none; border-radius: 20px; outline: none;">
+                    <button
+                        style="background: var(--accent-color); color: white; border: none; width: 50px; height: 50px; border-radius: 50%; cursor: pointer;"><i
+                            class="fa-solid fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="asset/js/auth.js"></script>
+    <script src="asset/js/cart.js"></script>
+    <script src="asset/js/script.js"></script>
+    <style>
+        .chat-list-item {
+            display: flex;
+            gap: 10px;
+            padding: 15px;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .chat-list-item:hover,
+        .chat-list-item.active {
+            background: #f8f9fa;
+        }
+
+        .avatar-circle {
+            width: 40px;
+            height: 40px;
+            background: #e0d7f1;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            color: #5e35b1;
+        }
+
+        .chat-info h4 {
+            font-size: 14px;
+            margin-bottom: 3px;
+        }
+
+        .chat-info p {
+            font-size: 12px;
+            color: #888;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            max-width: 150px;
+        }
+
+        .time {
+            font-size: 11px;
+            color: #aaa;
+            margin-left: auto;
+        }
+
+        .message {
+            max-width: 70%;
+            padding: 12px 18px;
+            border-radius: 18px;
+            font-size: 14px;
+            position: relative;
+        }
+
+        .message.received {
+            background: #f8f9fa;
+            align-self: flex-start;
+            border-bottom-left-radius: 4px;
+        }
+
+        .message.sent {
+            background: #e0d7f1;
+            align-self: flex-end;
+            border-bottom-right-radius: 4px;
+        }
+
+        .msg-time {
+            font-size: 10px;
+            opacity: 0.6;
+            margin-top: 5px;
+            display: block;
+        }
+    </style>
+</body>
+
+</html>

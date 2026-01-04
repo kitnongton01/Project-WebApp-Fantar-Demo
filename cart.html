@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fantar | Cart</title>
+    <link rel="stylesheet" href="asset/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-wind"></i>
+                <span>Fantar</span>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Explore New</span>
+                </a>
+                <a href="category.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-list"></i>
+                    <span>Category</span>
+                </a>
+                <a href="popular.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-bolt"></i>
+                    <span>Popular Product</span>
+                </a>
+                <a href="living_gifts.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-gift"></i>
+                    <span>Living and Gifts</span>
+                </a>
+                <a href="about.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-user"></i>
+                    <span>About Me</span>
+                </a>
+            </nav>
+
+            <div class="quick-action">
+                <p class="section-title">Quick Action</p>
+                <a href="request_product.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-couch"></i>
+                    <span>Request Product</span>
+                </a>
+                <a href="messages.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-message"></i>
+                    <span>Messages</span>
+                </a>
+            </div>
+
+            <div class="last-orders">
+                <p class="section-title">Last Orders</p>
+                <div class="order-item">
+                    <div class="order-img" style="background-color: #e0d7f1;"></div>
+                    <span>XYP Sofa... <a>View Order</a></span>
+                </div>
+                <div class="order-item">
+                    <div class="order-img" style="background-color: #d1ecf1;"></div>
+                    <span>CZ Vase... <a>View Order</a></span>
+                </div>
+                <div class="order-item">
+                    <div class="order-img" style="background-color: #fce4ec;"></div>
+                    <span>Angel sto... <a>View Order</a></span>
+                </div>
+                <div class="order-item">
+                    <div class="order-img" style="background-color: #e8f5e9;"></div>
+                    <span>Betty sto... <a>View Order</a></span>
+                </div>
+                <a class="see-all">See All</a>
+            </div>
+
+            <button class="logout-btn">
+                <span>Log Out</span>
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            </button>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="header">
+                <h2>Shopping Cart</h2>
+                <div class="header-right">
+                    <div class="user-profile">
+                        <img src="asset/img/Sample_User_Icon.png" alt="User">
+                    </div>
+                </div>
+            </header>
+
+            <div class="cart-container">
+                <!-- Cart Content -->
+                <div class="cart-left-section">
+                    <!-- Column Headers -->
+                    <div class="cart-items-header">
+                        <span>Product</span>
+                        <span>Description</span>
+                        <span>Quantity</span>
+                        <span>Total</span>
+                        <span></span>
+                    </div>
+
+                    <!-- Cart Items List (Dynamic) -->
+                    <div class="cart-list" id="cart-items-container">
+                        <!-- Items will be injected here by cart.js -->
+                    </div>
+                </div>
+
+                <div class="cart-summary">
+                    <h3>Order Summary</h3>
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span id="cart-subtotal">฿0.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Shipping</span>
+                        <span>Free</span>
+                    </div>
+                    <div class="summary-total">
+                        <span>Total</span>
+                        <span id="cart-total-price">฿0.00</span>
+                    </div>
+                    <button class="checkout-btn" onclick="checkout()">Place Order</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="asset/js/auth.js"></script>
+    <script src="asset/js/cart.js"></script>
+    <script src="asset/js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fantar | Premium Furniture Dashboard</title>
+    <link rel="stylesheet" href="asset/css/styles.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-wind"></i>
+                <span>Fantar</span>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-item active" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Explore New</span>
+                </a>
+                <a href="category.html" class="nav-item" style="text-decoration: none;">
+                    <i class="fa-solid fa-list"></i>
+                    <span>Category</span>
+                </a>
+                <a href="popular.html" class="nav-item" style="text-decoration: none;">
+                    <i class="fa-solid fa-bolt"></i>
+                    <span>Popular Product</span>
+                </a>
+                <a href="living_gifts.html" class="nav-item" style="text-decoration: none;">
+                    <i class="fa-solid fa-gift"></i>
+                    <span>Living and Gifts</span>
+                </a>
+                <a href="about.html" class="nav-item" style="text-decoration: none;">
+                    <i class="fa-solid fa-user"></i>
+                    <span>About Me</span>
+                </a>
+            </nav>
+
+            <div class="quick-action">
+                <p class="section-title">Quick Action</p>
+                <a href="request_product.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-couch"></i>
+                    <span>Request Product</span>
+                </a>
+                <a href="messages.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-message"></i>
+                    <span>Messages</span>
+                </a>
+            </div>
+
+            <div class="last-orders">
+                <p class="section-title">Last Orders</p>
+                <div class="order-item">
+                    <div class="order-img" style="background-color: #e0d7f1;"></div>
+                    <span>XYP Sofa... <a>View Order</a></span>
+                </div>
+                <div class="order-item">
+                    <div class="order-img" style="background-color: #d1ecf1;"></div>
+                    <span>CZ Vase... <a>View Order</a></span>
+                </div>
+                <div class="order-item">
+                    <div class="order-img" style="background-color: #fce4ec;"></div>
+                    <span>Angel sto... <a>View Order</a></span>
+                </div>
+                <div class="order-item">
+                    <div class="order-img" style="background-color: #e8f5e9;"></div>
+                    <span>Betty sto... <a>View Order</a></span>
+                </div>
+                <a class="see-all">See All</a>
+            </div>
+
+            <button class="logout-btn">
+                <span>Log Out</span>
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            </button>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Search">
+                </div>
+
+                <div class="header-right">
+                    <div class="tabs">
+                        <button class="tab active" data-mode="dashboard">Dashboard</button>
+                        <button class="tab" data-mode="website">Website</button>
+                    </div>
+                    <a href="cart.html" class="cart" style="text-decoration: none; color: inherit;">
+                        <span>Cart</span>
+                        <i class="fa-solid fa-cart-shopping"></i>
+                    </a>
+                    <div class="user-profile">
+                        <img src="asset/img/Sample_User_Icon.png" alt="User">
+                        <div class="user-info">
+                            <span class="user-name">Martin Geidt</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Discovery Section -->
+            <section class="discovery">
+                <div class="section-header">
+                    <h2>Discover Products</h2>
+                    <div class="filter-btns">
+                        <button class="filter-btn active">Special Price</button>
+                        <button class="filter-btn">New Product</button>
+                        <button class="filter-btn">Best Sellers</button>
+                    </div>
+                </div>
+
+                <div class="hero-grid">
+                    <div class="main-hero">
+                        <img src="asset/img/hero_banner_sofa_1767417777493-removebg-preview.png" alt="Sofa">
+                        <div class="hero-content">
+                            <p>Get UP TO</p>
+                            <h1>50% OFF</h1>
+                            <button class="cta-btn">Get Discount</button>
+                        </div>
+                    </div>
+                    <div class="product-card small">
+                        <div class="card-info">
+                            <h3>Ceramic Vase</h3>
+                            <p class="price">฿86. 00</p>
+                        </div>
+                        <img src="asset/img/ceramic_vase_1767417792292-removebg-preview.png" alt="Vase">
+                        <button class="add-cart-btn-icon"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                    <div class="product-card small">
+                        <div class="card-info">
+                            <h3>Angel Bar Stool</h3>
+                            <p class="price">฿230. 00</p>
+                        </div>
+                        <img src="asset/img/angel_bar_stool_1767417806059-removebg-preview.png" alt="Stool">
+                        <button class="add-cart-btn-icon"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                    <div class="product-card wide">
+                        <div class="card-info">
+                            <h3>Carole Sofa</h3>
+                            <p class="sub-text">Cotton Velvet</p>
+                            <p class="price large">฿278.87</p>
+                        </div>
+                        <img src="asset/img/carole_sofa_green_1767417823335-removebg-preview.png" alt="Green Sofa">
+                        <button class="add-cart-btn-icon"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Top Selling Section -->
+            <section class="top-selling">
+                <div class="section-header">
+                    <h2>Top selling products</h2>
+                </div>
+                <div class="selling-grid">
+                    <div class="selling-card">
+                        <div class="card-info">
+                            <h3>Visconti Chair</h3>
+                            <p class="price small">฿86.00</p>
+                        </div>
+                        <img src="asset/img/visconti_chair_1767417838542-removebg-preview.png" alt="Chair">
+                        <button class="add-cart-btn-icon"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                    <div class="selling-card">
+                        <div class="card-info">
+                            <h3>Fay Bar Chair</h3>
+                            <p class="price small">฿117. 88</p>
+                        </div>
+                        <img src="asset/img/fay_bar_chair_1767417853452-removebg-preview.png" alt="Bar Chair">
+                        <button class="add-cart-btn-icon"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                    <div class="selling-card wide">
+                        <div class="card-info">
+                            <h3>Betty Stool</h3>
+                            <p class="sub-text">Home, Office</p>
+                            <p class="price large">฿278.87</p>
+                        </div>
+                        <img src="asset/img/betty_stool_green_1767417868756-removebg-preview.png" alt="Betty Stool">
+                        <button class="add-cart-btn-icon"><i class="fa-solid fa-plus"></i></button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="asset/js/auth.js"></script>
+    <script src="asset/js/cart.js"></script>
+    <script src="asset/js/script.js"></script>
+</body>
+
+</html>

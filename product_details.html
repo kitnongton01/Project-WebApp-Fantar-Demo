@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fantar | Product Details</title>
+    <link rel="stylesheet" href="asset/css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar (Simplified for consistency) -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-wind"></i>
+                <span>Fantar</span>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Explore New</span>
+                </a>
+                <a href="category.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-list"></i>
+                    <span>Category</span>
+                </a>
+                <a href="popular.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-bolt"></i>
+                    <span>Popular Product</span>
+                </a>
+                <a href="living_gifts.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-gift"></i>
+                    <span>Living and Gifts</span>
+                </a>
+                <a href="about.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-user"></i>
+                    <span>About Me</span>
+                </a>
+            </nav>
+
+            <div class="quick-action">
+                <p class="section-title">Quick Action</p>
+                <a href="request_product.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-couch"></i>
+                    <span>Request Product</span>
+                </a>
+                <a href="messages.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-message"></i>
+                    <span>Messages</span>
+                </a>
+            </div>
+
+            <div class="last-orders">
+                <p class="section-title">Last Orders</p>
+                <div class="order-item">
+                    <div class="order-img" style="background-color: #e0d7f1;"></div>
+                    <span>XYP Sofa... <a>View Order</a></span>
+                </div>
+                <div class="order-item">
+                    <div class="order-img" style="background-color: #d1ecf1;"></div>
+                    <span>CZ Vase... <a>View Order</a></span>
+                </div>
+                <div class="order-item">
+                    <div class="order-img" style="background-color: #fce4ec;"></div>
+                    <span>Angel sto... <a>View Order</a></span>
+                </div>
+                <div class="order-item">
+                    <div class="order-img" style="background-color: #e8f5e9;"></div>
+                    <span>Betty sto... <a>View Order</a></span>
+                </div>
+                <a class="see-all">See All</a>
+            </div>
+
+            <button class="logout-btn">
+                <span>Log Out</span>
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            </button>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="header">
+                <a href="category.html" class="back-btn">
+                    <i class="fa-solid fa-arrow-left"></i> Back to Catalog
+                </a>
+                <div class="header-right">
+                    <a href="cart.html" class="cart" style="text-decoration: none; color: inherit;">
+                        <span>Cart</span>
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span class="cart-dot"></span>
+                    </a>
+                    <div class="user-profile">
+                        <img src="asset/img/Sample_User_Icon.png" alt="User">
+                    </div>
+                </div>
+            </header>
+
+            <div class="product-detail-container">
+                <!-- Product Image Section -->
+                <div class="product-gallery">
+                    <div class="main-image">
+                        <img src="asset/img/carole_sofa_green_1767417823335-removebg-preview.png" alt="Carole Sofa">
+                    </div>
+                </div>
+
+                <!-- Product Info Section -->
+                <div class="product-info">
+                    <span class="product-tag">Best Seller</span>
+                    <h1>Carole Sofa (Cotton Velvet)</h1>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                        <span>(4.8)</span>
+                    </div>
+                    <h2 class="price">$278.87</h2>
+
+                    <p class="description">
+                        Elevate your living space with the Carole Sofa, featuring plush cotton velvet upholstery in a
+                        calming mint green. Designed for both comfort and style, its tufted back and mid-century modern
+                        legs make it a perfect centerpiece.
+                    </p>
+
+                    <div class="options">
+                        <div class="color-option">
+                            <p>Color</p>
+                            <div class="colors">
+                                <span class="color-dot active" style="background-color: #8FD8C4;"></span>
+                                <span class="color-dot" style="background-color: #E6BECA;"></span>
+                                <span class="color-dot" style="background-color: #A4B0BE;"></span>
+                            </div>
+                        </div>
+                        <div class="qty-option">
+                            <p>Quantity</p>
+                            <div class="qty-control">
+                                <button>-</button>
+                                <span>1</span>
+                                <button>+</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="actions">
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="asset/js/auth.js"></script>
+    <script src="asset/js/cart.js"></script>
+    <script src="asset/js/script.js"></script>
+    <script>
+        gsap.from(".product-gallery", { x: -50, opacity: 0, duration: 1 });
+        gsap.from(".product-info", { x: 50, opacity: 0, duration: 1, delay: 0.2 });
+    </script>
+</body>
+
+</html>

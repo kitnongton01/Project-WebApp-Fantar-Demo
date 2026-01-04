@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fantar | Login</title>
+    <link rel="stylesheet" href="asset/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="auth-body">
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-logo">
+                <i class="fa-solid fa-wind"></i>
+                <span>Fantar</span>
+            </div>
+            <h2>Welcome Back</h2>
+            <p class="auth-subtitle">Login to manage your premium furniture.</p>
+
+            <form id="loginForm" class="auth-form">
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <div class="input-icon">
+                        <!-- <i class="fa-regular fa-envelope"></i> -->
+                        <input type="email" id="email" placeholder="name@example.com" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <div class="input-icon">
+                        <!-- <i class="fa-solid fa-lock"></i> -->
+                        <input type="password" id="password" placeholder="Enter your password" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="auth-btn">Log In</button>
+            </form>
+
+            <p class="auth-footer">
+                Don't have an account? <a href="register.html">Sign Up</a>
+            </p>
+        </div>
+        <div class="auth-image">
+            <img src="asset/img/noremovebg/hero_banner_sofa_1767417777493.png" alt="Furniture">
+            <!-- <div class="auth-overlay">
+                <h3>Design Your Dream Home</h3>
+                <p>Experience the best in luxury furniture.</p>
+            </div> -->
+        </div>
+    </div>
+    <script src="asset/js/auth.js"></script>
+</body>
+
+</html>

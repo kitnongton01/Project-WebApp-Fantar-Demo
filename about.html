@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fantar | About Me</title>
+    <link rel="stylesheet" href="asset/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <i class="fa-solid fa-wind"></i>
+                <span>Fantar</span>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Explore New</span>
+                </a>
+                <a href="category.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-list"></i>
+                    <span>Category</span>
+                </a>
+                <a href="popular.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-bolt"></i>
+                    <span>Popular Product</span>
+                </a>
+                <a href="living_gifts.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-gift"></i>
+                    <span>Living and Gifts</span>
+                </a>
+                <a href="about.html" class="nav-item active" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-user"></i>
+                    <span>About Me</span>
+                </a>
+            </nav>
+
+            <div class="quick-action">
+                <p class="section-title">Quick Action</p>
+                <a href="request_product.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-couch"></i>
+                    <span>Request Product</span>
+                </a>
+                <a href="messages.html" class="nav-item" style="text-decoration: none; color: inherit;">
+                    <i class="fa-solid fa-message"></i>
+                    <span>Messages</span>
+                </a>
+            </div>
+
+            <div class="last-orders">
+                <p class="section-title">Last Orders</p>
+                <div class="order-item">
+                    <div class="order-img" style="background-color: #e0d7f1;"></div>
+                    <span>XYP Sofa... <a>View Order</a></span>
+                </div>
+                <div class="order-item">
+                    <div class="order-img" style="background-color: #d1ecf1;"></div>
+                    <span>CZ Vase... <a>View Order</a></span>
+                </div>
+                <div class="order-item">
+                    <div class="order-img" style="background-color: #fce4ec;"></div>
+                    <span>Angel sto... <a>View Order</a></span>
+                </div>
+                <div class="order-item">
+                    <div class="order-img" style="background-color: #e8f5e9;"></div>
+                    <span>Betty sto... <a>View Order</a></span>
+                </div>
+                <a class="see-all">See All</a>
+            </div>
+
+            <button class="logout-btn">
+                <span>Log Out</span>
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            </button>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header class="header">
+                <h2>About the Developer</h2>
+                <div class="header-right">
+                    <div class="user-profile">
+                        <img src="asset/img/Sample_User_Icon.png" alt="User">
+                    </div>
+                </div>
+            </header>
+
+            <div class="profile-container">
+                <div class="profile-card">
+                    <div class="profile-header">
+                        <div class="profile-image-wrapper">
+                            <img src="asset/img/de04e2f1-108c-4619-9f0e-fb041f982a0c.jpg" alt="Profile Picture"
+                                id="profile-img">
+                        </div>
+                    </div>
+                    <div class="profile-body">
+                        <h1 class="profile-name">Nathawat Mayoon</h1>
+                        <p class="profile-id">Student ID: 67312168</p>
+                        <div class="profile-divider"></div>
+                        <p class="profile-role">Frontend Developer</p>
+
+                        <div class="profile-bio">
+                            <p class="bio-text">
+                                Hello! I am <span class="highlight-name">Nathawat Mayoon</span>, <br>
+                                a <span class="highlight-year">2nd Year</span> Information Technology Student at
+                                <br>
+                                <span class="highlight-uni"><i class="fa-solid fa-university"></i>
+                                    Naresuan University</span>.
+                            </p>
+                            <div class="student-badge">
+                                <i class="fa-solid fa-id-card"></i> Student ID: 67312168
+                            </div>
+                            <p class="bio-desc">
+                                This website, <strong>"Fantar"</strong>, was painstakingly crafted as part of my Web
+                                Technology coursework.
+                                It represents my passion for combining <span class="highlight-skill">Aesthetic
+                                    Design</span> with
+                                <span class="highlight-skill">Robust Functionality</span>.
+                            </p>
+                        </div>
+
+                        <div class="profile-grid">
+                            <div class="profile-section">
+                                <h3><i class="fa-solid fa-graduation-cap"></i> Education</h3>
+                                <ul class="edu-list">
+                                    <li>
+                                        <div class="edu-icon"><i class="fa-solid fa-school"></i></div>
+                                        <div class="edu-details">
+                                            <strong>Bachelor of Information Technology</strong>
+                                            <span>Naresuan University</span>
+                                            <span class="edu-year">2024 - Present</span>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="profile-section">
+                                <h3><i class="fa-solid fa-code"></i> Technical Skills</h3>
+                                <div class="skill-tags">
+                                    <span><i class="fa-brands fa-html5"></i> HTML5</span>
+                                    <span><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+                                    <span><i class="fa-brands fa-js"></i> JavaScript</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="profile-socials">
+                            <a href="#" class="social-btn"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#" class="social-btn"><i class="fa-regular fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="asset/js/auth.js"></script>
+    <script src="asset/js/script.js"></script>
+    <script>
+        // Simple entry animation
+        gsap.from(".profile-card", {
+            y: 30,
+            opacity: 0,
+            duration: 0.8,
+            ease: "power3.out",
+            delay: 0.2
+        });
+    </script>
+</body>
+
+</html>
